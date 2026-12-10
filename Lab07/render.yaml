@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: car-price-estimator
+    runtime: docker
+    plan: free
+    healthCheckPath: /health

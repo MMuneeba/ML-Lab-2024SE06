@@ -1,0 +1,63 @@
+{
+  "age_reference_year": 2020,
+  "internal_features": [
+    "Age",
+    "KM_k",
+    "CNG",
+    "Model"
+  ],
+  "fields": {
+    "model": {
+      "choices": [
+        {
+          "value": "Alto",
+          "label": "Suzuki Alto",
+          "ads": 971
+        },
+        {
+          "value": "City IVTEC",
+          "label": "Honda City IVTEC",
+          "ads": 286
+        },
+        {
+          "value": "Civic",
+          "label": "Honda Civic VTi Oriel Prosmatec",
+          "ads": 318
+        },
+        {
+          "value": "Corolla GLI",
+          "label": "Toyota Corolla GLI",
+          "ads": 724
+        },
+        {
+          "value": "Cultus VXR",
+          "label": "Suzuki Cultus VXR",
+          "ads": 1107
+        },
+        {
+          "value": "Mehran VXR",
+          "label": "Suzuki Mehran VXR",
+          "ads": 422
+        }
+      ]
+    },
+    "year": {
+      "min": 2005,
+      "max": 2018
+    },
+    "km": {
+      "min": 1000,
+      "max": 300000
+    },
+    "fuel": {
+      "choices": [
+        "Petrol",
+        "CNG"
+      ]
+    }
+  },
+  "price_range_lakh": {
+    "min": 1,
+    "max": 40
+  }
+}
