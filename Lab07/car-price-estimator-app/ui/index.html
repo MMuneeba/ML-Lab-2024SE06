@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarWorth PK · Used Car Price Estimator</title>
+  <meta name="description" content="Pick a brand and model, enter year, mileage and fuel, and get an estimated used-car price in PKR.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="wrap nav-in">
+      <a class="logo" href="#top"><span class="logo-dot"></span>CarWorth <b>PK</b></a>
+      <div class="nav-links">
+        <a href="#estimate">Estimate</a>
+        <a href="#how">How it works</a>
+        <a href="#about">About</a>
+        <a href="/docs">API</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="eyebrow">Used car price estimator</p>
+        <h1>Know what your car is worth before you buy or sell.</h1>
+        <p class="lead">Choose the brand and model, add the year, mileage and fuel type, and get an instant price estimate in PKR, based on thousands of real OLX Pakistan listings.</p>
+        <a class="cta" href="#estimate">Get my estimate</a>
+        <ul class="stats">
+          <li><b>3</b><span>brands</span></li>
+          <li><b>6</b><span>popular models</span></li>
+          <li><b>3,800+</b><span>listings used</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <main class="wrap" id="estimate">
+    <section class="grid">
+      <form id="car-form" class="card" novalidate>
+        <h2>Tell us about the car</h2>
+        <p class="sub">All fields are required. It takes about ten seconds.</p>
+
+        <div class="row">
+          <div class="field">
+            <label for="brand">Brand</label>
+            <select id="brand" required><option value="">Loading…</option></select>
+          </div>
+          <div class="field">
+            <label for="model">Model</label>
+            <select id="model" required disabled><option value="">Choose a brand first</option></select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="year">Model year</label>
+            <input id="year" type="number" inputmode="numeric" step="1" placeholder="e.g. 2014" required>
+            <small id="year-hint"></small>
+          </div>
+          <div class="field">
+            <label for="km">Mileage (km)</label>
+            <input id="km" type="number" inputmode="numeric" step="1" placeholder="e.g. 85000" required>
+            <small id="km-hint"></small>
+          </div>
+        </div>
+
+        <fieldset>
+          <legend>Fuel type</legend>
+          <label class="pill"><input type="radio" name="fuel" value="Petrol" checked><span>Petrol</span></label>
+          <label class="pill"><input type="radio" name="fuel" value="CNG"><span>CNG</span></label>
+        </fieldset>
+
+        <button type="submit" id="submit" disabled>Estimate price</button>
+        <p id="error" role="alert" hidden></p>
+      </form>
+
+      <aside class="side">
+        <div class="card preview" id="preview">
+          <div class="photo" id="car-photo"></div>
+          <div class="preview-text">
+            <p class="badge" id="car-brand">Your car</p>
+            <h3 id="car-name">Select a brand and model</h3>
+            <p id="car-info" class="muted">The car you pick appears here.</p>
+          </div>
+        </div>
+
+        <section id="result" class="card result" aria-live="polite" tabindex="-1" hidden>
+          <p class="result-label">Estimated price</p>
+          <p id="price-lakh" class="big"></p>
+          <p id="price-pkr" class="pkr"></p>
+          <p id="price-range" class="muted"></p>
+          <ul id="warnings"></ul>
+        </section>
+      </aside>
+    </section>
+
+    <section class="steps" id="how">
+      <h2>How it works</h2>
+      <div class="steps-grid">
+        <div class="step"><span>1</span><h3>Pick your car</h3><p>Choose the brand and the model from the list of cars our model has learned.</p></div>
+        <div class="step"><span>2</span><h3>Add the details</h3><p>Enter the model year, how many kilometres it has run and whether it uses petrol or CNG.</p></div>
+        <div class="step"><span>3</span><h3>Get your estimate</h3><p>The price comes back in lakh and in full PKR, with a typical range around it.</p></div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About this estimator</h2>
+      <ul class="ticks">
+        <li>Built on a Multiple Linear Regression model trained on cleaned OLX Pakistan used-car ads.</li>
+        <li>Newer cars cost more, higher mileage lowers the price, and each model has its own price level. The estimate follows those patterns.</li>
+        <li>Petrol or CNG is treated as its own factor in the estimate.</li>
+        <li>Works for model years 2005 to 2018 and mileage from 1,000 to 300,000 km, the range the model was trained on.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p id="age-note"></p>
+      <p>This is a guide, not a valuation. Real prices depend on condition, trim, location and the seller. The ads are older listings (age is counted from 2020), so today's market prices may be different.</p>
+      <p>Car pictures are illustrations. A university lab project &middot; <a href="/docs">API documentation</a></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

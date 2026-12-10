@@ -1,0 +1,23 @@
+{
+  "name": "used-car-price-linear-regression",
+  "saved_on": "2026-12-06",
+  "source_data": "pakistan_used_cars_clean.csv (cleaned OLX Pakistan used-car ads)",
+  "rows_used": 3828,
+  "train_rows": 3062,
+  "test_rows": 766,
+  "split": "80/20, random_state=42",
+  "target": "Price_lakh (lakh PKR; 1 lakh = 100,000 PKR)",
+  "training_steps": [
+    "Lab06 Task 4 filter (six models, Cash, 2005-2018, Petrol/CNG, 1-40 lakh, 1,000-300,000 km)",
+    "one-hot encode Model (drop first = Alto)",
+    "LinearRegression on Age, KM_k, CNG and the Model columns"
+  ],
+  "code": "Lab06.ipynb, Task 9",
+  "library_versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "joblib": "1.6.0"
+  }
+}

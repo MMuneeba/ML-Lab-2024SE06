@@ -1,0 +1,66 @@
+{
+  "test_ads": 766,
+  "test_mae_lakh": 1.243,
+  "test_rmse_lakh": 1.831,
+  "test_r2": 0.897,
+  "age_only_baseline": {
+    "test_mae_lakh": 3.081,
+    "test_r2": 0.539
+  },
+  "per_model": {
+    "Alto": {
+      "ads": 971,
+      "test_mae_lakh": 1.049,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_p5": 10000.0,
+      "km_p95": 164126.5,
+      "cng_share": 0.461
+    },
+    "City IVTEC": {
+      "ads": 286,
+      "test_mae_lakh": 0.78,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_p5": 10000.0,
+      "km_p95": 130000.0,
+      "cng_share": 0.035
+    },
+    "Civic": {
+      "ads": 318,
+      "test_mae_lakh": 3.403,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_p5": 10595.000000000002,
+      "km_p95": 150000.0,
+      "cng_share": 0.016
+    },
+    "Corolla GLI": {
+      "ads": 724,
+      "test_mae_lakh": 1.231,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_p5": 8006.0,
+      "km_p95": 150000.0,
+      "cng_share": 0.075
+    },
+    "Cultus VXR": {
+      "ads": 1107,
+      "test_mae_lakh": 0.775,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_p5": 10000.0,
+      "km_p95": 118700.00000000004,
+      "cng_share": 0.476
+    },
+    "Mehran VXR": {
+      "ads": 422,
+      "test_mae_lakh": 1.564,
+      "year_min": 2005,
+      "year_max": 2018,
+      "km_p5": 6000.0,
+      "km_p95": 100000.0,
+      "cng_share": 0.374
+    }
+  }
+}
