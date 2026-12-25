@@ -42,4 +42,5 @@ This repository contains the completed Jupyter Notebook (`Lab02.ipynb`) for Lab 
 ```bash
 jupyter notebook Lab02.ipynb
 ```
+Run Runtime → Restart and run all to reproduce all outputs and plots.
 
