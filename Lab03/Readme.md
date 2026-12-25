@@ -66,7 +66,7 @@ All six types of real-world data problems were resolved in order without Python 
 1. Place `pakistan_used_cars.csv` in the same directory as `Lab03.ipynb` (or upload it to Google Colab).
 2. Open `Lab03.ipynb` and select **Runtime → Restart and run all**.
 3. The notebook will reproduce all outputs and export `pakistan_used_cars_clean.csv` (shape `(20484, 11)`).
-4. **Submission path:** `ML-Lab-2024-SE-06/Lab03/Lab03.ipynb` (Due: Thursday 5 November 2026, 11:59 PM PKT).
+4. **Submission path:** `ML-Lab-2024SE06/Lab03/Lab03.ipynb` 
 
 ---
 
