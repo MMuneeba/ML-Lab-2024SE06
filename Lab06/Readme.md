@@ -69,7 +69,10 @@ print(df.describe())
 - **Transmission & Fuel Trends:** Explore the price gap between automatic and manual, or hybrid and petrol vehicles.
 
 ---
+🤝 Contributing
 
+Contributions, issues, and feature requests are welcome! If you find any data inconsistencies or would like to add updated scraped records, feel free to open an issue or submit a pull request.
+---
 ## 📄 License & Usage
 
 This dataset is shared for educational, research, and non-commercial analytical purposes. Please verify the original source's terms of use before commercial deployment.
