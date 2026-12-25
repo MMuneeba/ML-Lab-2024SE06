@@ -87,3 +87,6 @@ $$\text{Price\_lakh} = 23.967 - 1.146 \times \text{Age}$$
 2. Install dependencies if needed:
    ```bash
    pip install numpy pandas matplotlib scikit-learn
+   Open Lab05.ipynb in Jupyter Notebook or Google Colab.
+
+Run Runtime → Restart and run all to reproduce all outputs and plots.
