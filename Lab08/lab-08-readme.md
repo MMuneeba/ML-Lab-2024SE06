@@ -112,8 +112,8 @@ Data was split **80/20** (`X_train`: 712 rows, `X_test`: 179 rows with `69` surv
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/<your-username>/ML-Lab-2024-SE-06.git
-   cd ML-Lab-2024-SE-06/Lab07
+   git clone https://github.com/<your-MMuneeba>/ML-Lab-2024SE06.git
+   cd ML-Lab-2024SE06/Lab08
    ```
 2. Install required Python packages:
 
