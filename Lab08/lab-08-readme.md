@@ -1,4 +1,4 @@
-# Lab 07 · Logistic Regression (Titanic Survival Prediction)
+# Lab 08 · Logistic Regression (Titanic Survival Prediction)
 
 **Course:** CS-3105 Machine Learning Lab\
 **Lab Instructor:** Engr. Muhammad Awais\
@@ -26,7 +26,7 @@ This lab implements **Logistic Regression** to predict a binary outcome (`Surviv
 ```text
 ML-Lab-2024-SE-06/
 └── Lab07/
-    ├── Lab07.ipynb      # Main Jupyter Notebook with code, plots, and written answers
+    ├── Lab08.ipynb      # Main Jupyter Notebook with code, plots, and written answers
     ├── titanic.csv      # Dataset (891 passenger records, 12 columns)
     └── README.md        # Project documentation
 ```
@@ -120,7 +120,7 @@ Data was split **80/20** (`X_train`: 712 rows, `X_test`: 179 rows with `69` surv
    ```bash
    pip install numpy pandas matplotlib scikit-learn jupyter
    ```
-3. Ensure `titanic.csv` is in the same folder as `Lab07.ipynb`.
+3. Ensure `titanic.csv` is in the same folder as `Lab08.ipynb`.
 4. Launch Jupyter Notebook:
 
    ```bash
